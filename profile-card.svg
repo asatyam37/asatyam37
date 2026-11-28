@@ -49,7 +49,7 @@ text{font-family:'JetBrains Mono','SF Mono','Fira Code',Consolas,'DejaVu Sans Mo
 <text class="intro" x="46" y="105" style="font-size:11px;letter-spacing:3.4px;fill:#5b3d9e">HELLO, WORLD. I'M</text>
 <g class="intro">
 <text x="44" y="182" style="font-size:64px;font-weight:400;fill:url(#dots);stroke:#c9cbe0;stroke-width:1;paint-order:stroke">Satyam</text>
-<text x="44" y="250" style="font-size:64px;font-weight:400;fill:url(#dots);stroke:#c9cbe0;stroke-width:1;paint-order:stroke">Gupta</text></g>
+<text x="44" y="250" style="font-size:64px;font-weight:400;fill:url(#dots);stroke:#c9cbe0;stroke-width:1;paint-order:stroke"></text></g>
 <text class="intro intro2" x="48" y="316" style="font-size:13.5px;fill:#f4f5fb;font-weight:500">JavaScript / C++ / CSS</text>
 <text class="intro intro2" x="48" y="340" style="font-size:10.5px;fill:#8f97b8">On the public internet</text>
 
@@ -58,7 +58,7 @@ text{font-family:'JetBrains Mono','SF Mono','Fira Code',Consolas,'DejaVu Sans Mo
 <g>
 <text class="stat" x="48" y="432">REPOSITORIES</text><text class="num" x="47" y="466">19</text><circle class="blink" cx="214" cy="428" r="2.6" fill="#5b2fa8"/>
 <text class="stat" x="259" y="432">STARS</text><text class="num" x="258" y="466">0</text><circle class="blink" cx="426" cy="428" r="2.6" fill="#5b2fa8"/>
-<text class="stat" x="470" y="432">CONTRIBUTIONS</text><text class="num" x="469" y="466">383</text><circle class="blink" cx="637" cy="428" r="2.6" fill="#5b2fa8"/>
+<text class="stat" x="470" y="432">CONTRIBUTIONS</text><text class="num" x="469" y="466">393</text><circle class="blink" cx="637" cy="428" r="2.6" fill="#5b2fa8"/>
 <text class="stat" x="681" y="432">FOLLOWERS</text><text class="num" x="680" y="466">0</text><circle class="blink" cx="848" cy="428" r="2.6" fill="#5b2fa8"/>
 </g>
 </svg>
