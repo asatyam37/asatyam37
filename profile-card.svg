@@ -58,7 +58,7 @@ text{font-family:'JetBrains Mono','SF Mono','Fira Code',Consolas,'DejaVu Sans Mo
 <g>
 <text class="stat" x="48" y="432">REPOSITORIES</text><text class="num" x="47" y="466">19</text><circle class="blink" cx="214" cy="428" r="2.6" fill="#5b2fa8"/>
 <text class="stat" x="259" y="432">STARS</text><text class="num" x="258" y="466">0</text><circle class="blink" cx="426" cy="428" r="2.6" fill="#5b2fa8"/>
-<text class="stat" x="470" y="432">CONTRIBUTIONS</text><text class="num" x="469" y="466">396</text><circle class="blink" cx="637" cy="428" r="2.6" fill="#5b2fa8"/>
+<text class="stat" x="470" y="432">CONTRIBUTIONS</text><text class="num" x="469" y="466">399</text><circle class="blink" cx="637" cy="428" r="2.6" fill="#5b2fa8"/>
 <text class="stat" x="681" y="432">FOLLOWERS</text><text class="num" x="680" y="466">0</text><circle class="blink" cx="848" cy="428" r="2.6" fill="#5b2fa8"/>
 </g>
 </svg>
